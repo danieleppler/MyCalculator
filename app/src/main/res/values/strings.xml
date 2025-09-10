@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">MyCalculator</string>
+    <string name="ResetEquationSymbol">AC</string>
+    <string name="ParenthesesButtonSymbol">()</string>
+    <string name="PercentButtonSymbol">%</string>
+    <string name="DivideButtonSymbol">÷</string>
+</resources>
